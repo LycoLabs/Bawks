@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="images/bawks_bird.png" alt="Project Screenshot" width="500">
+</p>
+
+
 # Project Name
 
 A brief description of what this project does and who it is for.
